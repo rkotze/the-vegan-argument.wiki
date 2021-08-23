@@ -21,7 +21,7 @@ How does cows milk compare the plant-based milks?
 
 Looking at the global averages illustrated in the chart below, producing a glass of dairy milk results in almost three times the greenhouse gas emissions of any non-dairy milks, according to a University of Oxford study.
 
-<img src="https://ichef.bbci.co.uk/news/800/cpsprodpb/9123/production/_105755173_milk_alternatives-updated-optimised-nc.png" alt="Graph showing environmental impact of one glass (200ml) of different milks" />
+<img src="https://ichef.bbci.co.uk/news/800/cpsprodpb/9123/production/_105755173_milk_alternatives-updated-optimised-nc.png" alt="Graph showing environmental impact of one glass (200ml) of different milks" width="60%" />
 
 ## Disinformation from the dairy industry
 
