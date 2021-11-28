@@ -1,1 +1,1 @@
-[Working in a slaughter house](https://www.bbc.co.uk/news/stories-50986683)
+[Confessions of a slaughterhouse worker](https://www.bbc.co.uk/news/stories-50986683)
