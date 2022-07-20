@@ -16,3 +16,4 @@
 * [Drugs/Cosmetics Industry](https://github.com/rkotze/the-vegan-argument/wiki/Drugs-CosmeticsDairy-industry)
 * [Entertainment Industry](https://github.com/rkotze/the-vegan-argument/wiki/Entertainment-industry)
 * [Pets Industry](https://github.com/rkotze/the-vegan-argument/wiki/Pets-industry)
+* [Documentaries](https://github.com/rkotze/the-vegan-argument/wiki/Documentaries)
