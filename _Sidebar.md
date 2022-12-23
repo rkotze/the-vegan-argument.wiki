@@ -2,6 +2,10 @@
 
 * [Home](https://github.com/rkotze/the-vegan-argument/wiki)
 
+**Maps**
+
+* [Australia - Farm Transparency Repository](https://www.farmtransparency.org/)
+
 **Industries**
 
 * [Dairy Industry](https://github.com/rkotze/the-vegan-argument/wiki/Dairy-industry)
